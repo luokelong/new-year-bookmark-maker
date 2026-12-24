@@ -1,0 +1,8 @@
+{
+  "name": "New Year Bookmark Maker",
+  "description": "Customize year, greetings, names, cut shapes & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
